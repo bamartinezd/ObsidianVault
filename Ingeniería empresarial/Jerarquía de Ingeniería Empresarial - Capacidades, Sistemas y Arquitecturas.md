@@ -130,8 +130,11 @@ En este nivel se detalla **cómo se construyen** estos sistemas internamente par
 ### 3.6. WMS / TMS (Almacenes y Logística)
 * **Top 3 Arquitecturas y Patrones:**
   1. **Event-Driven Architecture en Tiempo Real (IoT / Edge):** Procesa lecturas de escáneres RF, sensores RFID y GPS de flotas como flujos continuos de eventos de baja latencia.
+![[wms_realtime_event_driven_iot.svg|700]]
   2. **Arquitectura Híbrida Edge-Cloud (Offline-First):** Permite que los centros de distribución sigan operando localmente si cae la conectividad hacia la nube central, sincronizando estados posteriormente.
+![[wms_hybrid_edge_cloud_offline_first.svg|700]]
   3. **Arquitectura Basada en Actores / Modelos Espaciales:** Representa ubicaciones físicas (pasillos, estanterías, vehículos) como entidades concurrentes con estado propio.
+![[wms_actor_spatial_model.svg|700]]
 * **Empresa Referente:** **Mercado Libre (Mercado Envíos)** — Opera una red logística de alta velocidad basada en streaming de eventos (Kafka), microservicios geoespaciales y procesamiento en tiempo real para ruteo y clasificación en centros de distribución.
 
 ### 3.7. HCM / HRIS (Talento y Nómina)
