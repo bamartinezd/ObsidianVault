@@ -51,22 +51,22 @@ bool esValido = false;
 
 ### Tipos de Datos Primitivos
 
-| Tipo      | Tamaño       | Rango               | Ejemplo                 |
-| --------- | ------------ | ------------------- | ----------------------- |
-| `byte`    | 1 byte       | 0 a 255             | `byte b = 255;`         |
-| `sbyte`   | 1 byte       | -128 a 127          | `sbyte sb = -100;`      |
-| `short`   | 2 bytes      | -32,768 a 32,767    | `short s = 1000;`       |
-| `ushort`  | 2 bytes      | 0 a 65,535          | `ushort us = 60000;`    |
-| `int`     | 4 bytes      | -2.1B a 2.1B        | `int i = 100000;`       |
-| `uint`    | 4 bytes      | 0 a 4.2B            | `uint ui = 3000000000;` |
-| `long`    | 8 bytes      | ±9.2 quintillón     | `long l = 9999999999;`  |
-| `ulong`   | 8 bytes      | 0 a 18.4 quintillón | `ulong ul = 100;`       |
-| `float`   | 4 bytes      | ±3.4 × 10³⁸         | `float f = 3.14f;`      |
-| `double`  | 8 bytes      | ±1.7 × 10³⁰⁸        | `double d = 3.14159;`   |
-| `decimal` | 16 bytes     | ±7.9 × 10²⁸         | `decimal m = 199.99m;`  |
-| `char`    | 2 bytes      | Unicode             | `char c = 'A';`         |
-| `string`  | Variable     | Texto               | `string s = "Hola";`    |
-| `bool`    | 1 bit lógico | true/false          | `bool v = true;`        |
+| Tipo | Tamaño | Rango | Ejemplo |
+|------|--------|-------|---------|
+| `byte` | 1 byte | 0 a 255 | `byte b = 255;` |
+| `sbyte` | 1 byte | -128 a 127 | `sbyte sb = -100;` |
+| `short` | 2 bytes | -32,768 a 32,767 | `short s = 1000;` |
+| `ushort` | 2 bytes | 0 a 65,535 | `ushort us = 60000;` |
+| `int` | 4 bytes | -2.1B a 2.1B | `int i = 100000;` |
+| `uint` | 4 bytes | 0 a 4.2B | `uint ui = 3000000000;` |
+| `long` | 8 bytes | ±9.2 quintillón | `long l = 9999999999;` |
+| `ulong` | 8 bytes | 0 a 18.4 quintillón | `ulong ul = 100;` |
+| `float` | 4 bytes | ±3.4 × 10³⁸ | `float f = 3.14f;` |
+| `double` | 8 bytes | ±1.7 × 10³⁰⁸ | `double d = 3.14159;` |
+| `decimal` | 16 bytes | ±7.9 × 10²⁸ | `decimal m = 199.99m;` |
+| `char` | 2 bytes | Unicode | `char c = 'A';` |
+| `string` | Variable | Texto | `string s = "Hola";` |
+| `bool` | 1 bit lógico | true/false | `bool v = true;` |
 
 ### Constantes y Valores Literales
 

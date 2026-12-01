@@ -98,9 +98,10 @@ En este nivel se detalla **cómo se construyen** estos sistemas internamente par
 ### 3.3. PSP / Pasarelas de Pago y Facturación
 * **Top 3 Arquitecturas y Patrones:**
   1. **Arquitectura Basada en Máquinas de Estado Finitas (State Machines) + Idempotencia:** Modela cada pago (`Created -> Authorized -> Captured -> Settled`) garantizando que reintentos por fallos de red nunca cobren dos veces.
+https://medium.com/@shadovector/payment-gateway-architecture-e8207f1afafa
 ![[psp_state_machine_idempotency.svg|700]]
 
-  2. **Saga Pattern (Orquestada) + Transactional Outbox:** Coordina pasos distribuidos entre bóveda de tarjetas, motor antifraude, redes bancarias y libro contable sin bloqueos distribuidos (2PC).
+  3. **Saga Pattern (Orquestada) + Transactional Outbox:** Coordina pasos distribuidos entre bóveda de tarjetas, motor antifraude, redes bancarias y libro contable sin bloqueos distribuidos (2PC).
 ![[psp_saga_outbox.png|700]]
 
   3. **Cell-Based Architecture (Arquitectura Celular):** Aísla particiones de tráfico de pagos en celdas independientes para limitar el radio de impacto (*blast radius*) ante caídas regionales.
