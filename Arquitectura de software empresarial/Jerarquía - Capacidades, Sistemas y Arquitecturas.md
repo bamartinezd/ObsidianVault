@@ -140,22 +140,31 @@ En este nivel se detalla **cómo se construyen** estos sistemas internamente par
 ### 3.7. HCM / HRIS (Talento y Nómina)
 * **Top 3 Arquitecturas y Patrones:**
   1. **Arquitectura Orientada a Objetos en Memoria con Versionado Temporal (Effective-Dated):** Permite consultar y calcular estados históricos o futuros (ej. un aumento salarial que entra en vigor el próximo mes) sin sobrescribir datos.
+![[hcm_effective_dated_object_model.svg|700]]
   2. **Batch Processing Paralelo / Distributed Compute:** Ejecuta el cálculo masivo de nómina de cientos de miles de empleados mediante particionamiento paralelo y reglas fiscales configurables.
+![[hcm_parallel_payroll_batch.svg|700]]
   3. **Domain-Driven Design (DDD) con Motores de Reglas (BPM/DMN):** Separa el núcleo de datos del empleado de los complejos flujos de aprobación y leyes laborales por jurisdicción.
+![[hcm_ddd_bpm_dmn_rules.svg|700]]
 * **Empresa Referente:** **Workday** — Construyó su plataforma sobre un modelo de datos en memoria orientado a objetos con gestión nativa de fechas efectivas (*effective dating*) y motores de procesos de negocio configurables.
 
 ### 3.8. ITSM / Operación Empresarial
 * **Top 3 Arquitecturas y Patrones:**
   1. **Arquitectura Orientada a Grafos (CMDB - Configuration Management Database):** Modela activos de TI y sus dependencias como un grafo para analizar el impacto de un incidente en cascada.
+![[itsm_graph_cmdb_impact.svg|700]]
   2. **Workflow Engine Architecture (Orquestación de Procesos):** Motor central de estados y colas de trabajo que enruta incidentes, aprobaciones y cambios según reglas SLA.
+![[itsm_workflow_engine_sla.svg|700]]
   3. **Plugin / App-Platform Architecture:** Núcleo extensible donde módulos de incidentes, cambios y activos comparten una misma base de datos relacional y motor de flujos.
+![[itsm_plugin_app_platform.svg|700]]
 * **Empresa Referente:** **ServiceNow** — Referente absoluto en plataformas de flujos de trabajo empresariales construidas sobre una CMDB relacional/grafo unificada.
 
 ### 3.9. MDM / Data Warehouse y Analítica
 * **Top 3 Arquitecturas y Patrones:**
   1. **Arquitectura Lakehouse (Medallion: Bronze, Silver, Gold):** Combina el bajo costo del almacenamiento de objetos con transacciones ACID (Delta Lake / Apache Iceberg) para ingesta cruda, limpieza y consumo analítico.
+![[mdm_dwh_lakehouse_medallion.svg|700]]
   2. **Data Mesh (Malla de Datos Descentralizada):** Trata los datos como productos gobernados por cada dominio empresarial (Ventas, Pagos, Logística) en lugar de un único equipo monolítico de ETL.
+![[mdm_dwh_data_mesh.svg|700]]
   3. **Separación de Cómputo y Almacenamiento:** Permite escalar clústeres de consulta analítica de forma elástica e independiente del volumen de datos almacenados.
+![[mdm_dwh_compute_storage_separation.svg|700]]
 * **Empresa Referente:** **Snowflake / Netflix** — Snowflake popularizó la separación elástica entre almacenamiento y cómputo en la nube, mientras que Netflix es referente en arquitecturas *Lakehouse* basadas en Apache Iceberg a escala de petabytes.
 
 ---
