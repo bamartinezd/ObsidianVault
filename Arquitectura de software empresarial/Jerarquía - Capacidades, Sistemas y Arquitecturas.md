@@ -111,10 +111,11 @@ https://medium.com/@shadovector/payment-gateway-architecture-e8207f1afafa
 ### 3.4. OMS / E-Commerce de Alta Escala
 * **Top 3 Arquitecturas y Patrones:**
   1. **Microservicios MACH (Microservices, API-first, Cloud-native, Headless):** Desacopla totalmente la experiencia visual (*frontend*) de los motores de catálogo, carrito, precios y órdenes.
+https://machalliance.org/mach-principles
 ![[oms_mach_microservices.svg|700]]
-  2. **CQRS + Caché Distribuida Multinivel:** Soporta picos masivos de lectura (catálogo y precios en *Black Friday*) separándolos de las escrituras críticas de reserva de inventario.
+  3. **CQRS + Caché Distribuida Multinivel:** Soporta picos masivos de lectura (catálogo y precios en *Black Friday*) separándolos de las escrituras críticas de reserva de inventario.
 ![[oms_cqrs_multilevel_cache.svg|700]]
-  3. **Saga Coreografiada sobre Streaming de Eventos:** Comunica confirmación de pedido, descuento de stock, facturación y notificación logística mediante tópicos de eventos.
+  4. **Saga Coreografiada sobre Streaming de Eventos:** Comunica confirmación de pedido, descuento de stock, facturación y notificación logística mediante tópicos de eventos.
 ![[oms_choreographed_saga_event_stream.svg|700]]
 * **Empresa Referente:** **commercetools / Amazon** — Amazon popularizó los microservicios desacoplados con bases de datos independientes por dominio para escalar el carrito y el procesamiento de órdenes de forma autónoma.
 
