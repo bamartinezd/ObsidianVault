@@ -26,15 +26,15 @@ El objetivo no es acumular frameworks, sino aprender a seleccionar arquitecturas
 
 ### 1.1 Roles objetivo
 
-| Rol | Enfoque | Encaje con experiencia backend |
-| :--- | :--- | :--- |
-| Backend / Platform Engineer (AI Products) | APIs, integración de modelos, datos, colas, seguridad, latencia y observabilidad | Muy alto |
-| AI Engineer / Applied AI Engineer | RAG, workflows, agentes, herramientas, evaluación y optimización | Alto |
-| AI Platform Engineer | Infraestructura, gateways, serving, evaluación, observabilidad y plataformas multi-tenant | Alto |
-| LLM Engineer | Integración, contexto, recuperación, inferencia y optimización de LLMs | Alto |
-| AI Systems Architect | Diseño de plataformas y sistemas empresariales de IA | Evolución posible |
-| ML Engineer | Entrenamiento, adaptación, despliegue y evaluación de modelos ML | Requiere mayor profundización |
-| Research Scientist / Deep Learning Researcher | Investigación y desarrollo de modelos | No es la ruta inicial recomendada |
+| Rol                                           | Enfoque                                                                                                                                                                         | Encaje con experiencia backend    |
+| :-------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------------- |
+| Backend / Platform Engineer (AI Products)     | APIs, integración de modelos, datos, colas, seguridad, latencia y observabilidad                                                                                                | Muy alto                          |
+| AI Engineer / Applied AI Engineer             | Se centra en construir aplicaciones y productos de IA (RAG, workflows, agentes, herramientas, evaluación y optimización) asegurando que los resultados sean precisos y fiables. | Alto                              |
+| AI Platform Engineer                          | Infraestructura, gateways, serving, evaluación, observabilidad y plataformas multi-tenant                                                                                       | Alto                              |
+| LLM Engineer                                  | Integración, contexto, recuperación, inferencia y optimización de LLMs                                                                                                          | Alto                              |
+| AI Systems Architect                          | Diseño de plataformas y sistemas empresariales de IA                                                                                                                            | Evolución posible                 |
+| ML Engineer                                   | Entrenamiento, adaptación, despliegue y evaluación de modelos ML                                                                                                                | Requiere mayor profundización     |
+| Research Scientist / Deep Learning Researcher | Investigación y desarrollo de modelos                                                                                                                                           | No es la ruta inicial recomendada |
 
 ### 1.2 Estrategia de posicionamiento
 
