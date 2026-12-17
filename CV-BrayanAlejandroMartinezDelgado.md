@@ -1,5 +1,5 @@
 # Brayan Alejandro Martinez Delgado
-**Backend | Full-stack Software Developer**
+**Senior Software Engineer | Backend & Full Stack | C# | .NET | .NET Core | Cloud Native | Azure | AWS | Microservices | Distributed Systems | High Concurrency Architecture**
 
 **Email:** alejandromardelg@gmail.com · **LinkedIn:** [linkedin.com/in/bamartinezd](https://linkedin.com/in/bamartinezd) · **GitHub:** [github.com/bamartinezd](https://github.com/bamartinezd) · **X:** [x.com/bamartinezd](https://x.com/bamartinezd) · **HackerRank:** [hackerrank.com/alejandromardelg](https://www.hackerrank.com/alejandromardelg) · **Phone:** +57 3204796677 · **Location:** Bogotá, Colombia
 
