@@ -7,7 +7,7 @@
 
 ## Summary
 
-Software Engineer with 13 years of experience (10+ in C# .NET) across Banking, Healthcare, and Logistics. I implement & orchestrate the complete SDLC as distributed, cloud-native services and skills in Data Structures and Algorithms.
+Software Engineer with 12+ years of experience (8+ in C# .NET) across Banking, Healthcare, and Logistics. I implement & orchestrate the complete SDLC as distributed, cloud-native services and skills in Data Structures and Algorithms.
 
 **AI & Automation:** n8n workflow automation, Claude Code, OpenCode, Cursor, GitHub Copilot, spec-driven development (SDD), AI-assisted code review & test generation.
 
