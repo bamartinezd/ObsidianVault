@@ -1,0 +1,47 @@
+Pantallas externas conectadas (EDID):
+
+Conector  | Marca | Fabricante | Modelo/Referencia | Nº serie  | Tamaño físico
+DP-5      | Dell  | DEL (Dell)| U2723QE           | 71S19P3   | 600x340 mm (27")
+DP-7      | HP    | HPN (HP)  | 27x               | CNK0440MB4| 600x340 mm (27")
+
+- DP-5: Dell U2723QE, 4K (3840x2160) @ 60 Hz (principal)
+- DP-7: HP 27x, 4K (3840x2160) @ 144 Hz
+
+== AVERIA DELL U2723QE (golpe) ==
+Sintomas: pantalla quebrada, muchos pixeles perdidos y sueltos en rojo/verde/azul.
+Componente a reemplazar: modulo de pantalla LCD 27" 4K (eDP, 30 pines)
+Fabricante del panel: LG Display
+Referencia del panel: LM270WR9-SSA1 (compatible tambien con U2723QX)
+Estado: rotura fisica del cristal; no se repara, solo se reemplaza el modulo.
+
+== FICHA TECNICA LM270WR9-SSA1 (verificada) ==
+- Tamano: 27" (68.47 cm diagonal activa)
+- Resolucion: 4K UHD 3840x2160, 163 PPI
+- Tecnologia: IPS Black (a-Si TFT-LCD), contraste 2000:1, 89/89/89/89
+- Frecuencia: 60 Hz
+- Interfaz: eDP de 30 pines (4 lanes, HBR2), sin driver de backlight
+- Color: 10 bit (8bit+FRC), 1.07B colores, 97% DCI-P3
+- Brillo: 400 cd/m2 (typ.)
+- Area activa: 596.736 x 335.664 mm; outline: 608.8 x 349.4 x 15.3 mm
+- Backlight: WLED 19S4P, 30K horas, antirreflejo matte (Haze 25%, 3H)
+- Compatible: Dell UltraSharp U2723QE / U2723QX (repuesto original)
+- Estado de la verificacion: ficha tecnica CORRECTA
+- A confirmar por el usuario: canales de compra y talleres de Bogota (no verificables desde aqui)
+
+== 2 OPCIONES DE SOLUCION ==
+OPCION A - Reparar la Dell (conserva hub completo):
+- Comprar el panel nuevo LM270WR9-SSA1 en AliExpress (referencia original U2723QE/U2723QX)
+- Enlace: https://es.aliexpress.com/item/1005009348270566.html
+- Precio panel: 571.830 COP (13/09/2026, actualizado por el usuario)
+- Mano de obra (si no lo instala el usuario): ~USD 30-80 en Bogota
+- Conserva el dock completo de la Dell (RJ45, 5x USB-A, daisy-chain, KVM)
+- Requiere desmontaje delicado o servicio tecnico
+
+OPCION B - Comprar LG UltraFine 27UQ850V-W (monitor nuevo):
+- Mismo panel 27" 4K IPS Black, contraste 2000:1, DCI-P3 98%, HDR400
+- USB-C 90W PD con DP Alt Mode + hub USB (mas puertos que la -W original)
+- HDMI x2, DP x1, altavoces MaxxAudio, AMD FreeSync, hardware calibration
+- Precio: 2160107 COP (unos 699 USD) (13/09/2026, actualizado por el usuario)
+- NOTA: es pantalla + USB-C 90W, NO hub/dock completo (sin RJ45 ni daisy-chain)
+- Cumple el requisito minimo del usuario (cargar + proyectar con un solo cable); hub completo no es necesario
+- Pagina oficial: https://www.lg.com/us/monitors/lg-27uq850v-w-4k-uhd-monitor
