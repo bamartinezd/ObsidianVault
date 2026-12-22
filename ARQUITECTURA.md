@@ -29,12 +29,12 @@ Todas las opciones de arriba. Responden a la pregunta: **¿Un solo proceso o muc
 
 Define **cómo se estructuran las carpetas, dependencias y flujos** *dentro de un mismo proceso*.
 
-| Arquitectura | Idea central | ¿Cuándo usarla? |
-|---|---|---|
-| **Layered (N-capas)** | Separación horizontal: Presentation → Application → Domain → Infrastructure | Servicios CRUD simples, sin lógica compleja ni providers intercambiables |
+| Arquitectura                     | Idea central                                                                                           | ¿Cuándo usarla?                                                                   |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
+| **Layered (N-capas)**            | Separación horizontal: Presentation → Application → Domain → Infrastructure                            | Servicios CRUD simples, sin lógica compleja ni providers intercambiables          |
 | **Hexagonal (Ports & Adapters)** | El dominio en el centro; la infraestructura son "adaptadores" que se enchufan a "puertos" (interfaces) | Cuando tenés infraestructura intercambiable (Kafka/RabbitMQ/SNS, SQL/NoSQL, etc.) |
-| **Onion** | Capas concéntricas; el dominio en el núcleo, la infraestructura en el borde exterior | Similar a Hexagonal pero con más énfasis en las capas de Application |
-| **Clean** | Variante de Onion + Hexagonal popularizada por Uncle Bob; separa Use Cases como capa explícita | Microservicios con reglas de negocio complejas, múltiples casos de uso |
+| **Onion**                        | Capas concéntricas; el dominio en el núcleo, la infraestructura en el borde exterior                   | Similar a Hexagonal pero con más énfasis en las capas de Application              |
+| **Clean**                        | Variante de Onion + Hexagonal popularizada por Uncle Bob; separa Use Cases como capa explícita         | Microservicios con reglas de negocio complejas, múltiples casos de uso            |
 
 ### ¿Qué es comparable en este nivel?
 
